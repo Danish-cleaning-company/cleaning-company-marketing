@@ -5,21 +5,13 @@ import { Homepage } from "@/components/sections/Homepage";
 import { siteConfig } from "@/config/site";
 import "./homepage.css";
 
-const title = "Erhvervsrengøring i Kolding | Kolding Rengøring";
+const title = "Erhvervsrengøring i Kolding – Dit lokale rengøringsfirma";
 const description =
-  "Professionel erhvervsrengøring i Kolding til restauranter, kontorer, institutioner og solcentre. Fast, stabil og grundig rengøring med fair priser og hurtig respons.";
+  "Lokalt rengøringsfirma i Kolding med faste erhvervsaftaler til kontorer, restauranter og institutioner. Få et uforpligtende tilbud inden for 24 timer.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
   description,
-  keywords: [
-    "rengøring Kolding",
-    "erhvervsrengøring",
-    "professionel rengøring",
-    "restaurant rengøring",
-    "kontor rengøring",
-    "rengøringsfirma Kolding",
-  ],
   alternates: { canonical: siteConfig.url },
   openGraph: {
     title,
@@ -48,10 +40,14 @@ export default function HomePage() {
             postalCode: "6000",
             addressCountry: "DK",
           },
-          priceRange: "DKK",
           description:
             "Kolding Rengøring tilbyder professionel erhvervsrengøring til restauranter, kontorer, institutioner og solcentre i Kolding og omegn.",
-          areaServed: { "@type": "Place", name: "Kolding" },
+          areaServed: [
+            { "@type": "City", name: "Kolding" },
+            { "@type": "City", name: "Vejle" },
+            { "@type": "City", name: "Haderslev" },
+            { "@type": "City", name: "Egtved" },
+          ],
           sameAs: Object.values(siteConfig.social),
         }}
       />

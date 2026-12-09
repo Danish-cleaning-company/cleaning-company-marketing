@@ -826,6 +826,95 @@
     color: #001E3C;
 }
 
+.homepage-faq {
+  padding: clamp(2.5rem, 5vw, 4.5rem) 1.25rem;
+  background: #fff;
+  color: #111c26;
+}
+
+.homepage-faq-list {
+  max-width: 760px;
+  margin: 1.5rem auto 0;
+  border-top: 1px solid #e1dac9;
+}
+
+.homepage-faq details {
+  border-bottom: 1px solid #e1dac9;
+}
+
+.homepage-faq summary {
+  padding: 1rem 0.75rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.homepage-faq summary:hover,
+.homepage-faq details[open] {
+  background: #f8f6f1;
+}
+
+.homepage-faq summary:focus-visible {
+  outline: 2px solid #001e3c;
+  outline-offset: -2px;
+}
+
+.homepage-faq details p {
+  margin: 0;
+  padding: 0 0.75rem 1rem;
+  line-height: 1.6;
+}
+
+.homepage-faq details a {
+  color: #001e3c;
+  text-decoration: underline;
+}
+
+.why-choose {
+  padding: clamp(2.5rem, 5vw, 4.5rem) 1.25rem;
+  background: #f8f6f1;
+  color: #111c26;
+  text-align: center;
+}
+
+.why-choose-intro {
+  max-width: 62ch;
+  margin: 0 auto 1.5rem;
+  line-height: 1.6;
+}
+
+.why-choose-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  max-width: 1080px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.why-choose-card {
+  padding: 1.25rem;
+  border: 1px solid #e1dac9;
+  border-left: 4px solid #bf8c80;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.why-choose-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.why-choose-card p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 740px) {
+  .why-choose-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 #pricing ul {
   list-style: none;
   padding: 0;
@@ -875,4 +964,63 @@
 
 .pricing-btn:hover {
   background: #ffffff;
+}
+
+.customer-journey {
+  padding: clamp(2.5rem, 5vw, 4.5rem) 1.25rem;
+  background: #f8f6f1;
+  color: #111c26;
+  text-align: center;
+}
+
+.customer-journey-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  max-width: 1080px;
+  margin: 1.5rem auto;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.customer-journey-steps li {
+  padding: 1.25rem;
+  border: 1px solid #e1dac9;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.customer-journey-number {
+  display: inline-block;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  background: #d9d1b8;
+  font-weight: 700;
+}
+
+.customer-journey-steps h3 {
+  margin: 0.8rem 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.customer-journey-steps p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.customer-journey .pricing-btn:hover {
+  border-color: #111c26;
+}
+
+@media (max-width: 900px) {
+  .customer-journey-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 540px) {
+  .customer-journey-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
