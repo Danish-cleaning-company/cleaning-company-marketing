@@ -5,8 +5,8 @@ export const siteConfig = {
   url: "https://kolding-rengoering.dk",
   contact: {
     email: "info@kolding-rengoering.dk",
-    phoneDisplay: "+45 91 84 21 49",
-    phoneHref: "tel:+4591842149",
+    phoneDisplay: "+45 32 75 84 82",
+    phoneHref: "tel:+4532758482",
   },
   logos: {
     header: "/images/header_logo.png",
